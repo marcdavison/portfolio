@@ -94,34 +94,18 @@ export const courses = [
   },
 ]
 
-// level is 0–100 (how full the bar is).
+// Skills, grouped. Shown as a simple list under each heading.
 export const technology = [
   {
     group: 'Frontend',
-    items: [
-      { name: 'React', level: 90 },
-      { name: 'React Native', level: 85 },
-      { name: 'TypeScript', level: 80 },
-      { name: 'JavaScript', level: 90 },
-      { name: 'HTML', level: 90 },
-      { name: 'CSS', level: 80 },
-    ],
+    items: ['React', 'React Native', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
   },
   {
     group: 'Backend',
-    items: [
-      { name: 'Firebase', level: 85 },
-      { name: 'Cloud Functions', level: 75 },
-      { name: 'Firestore', level: 80 },
-      { name: 'Node.js', level: 70 },
-    ],
+    items: ['Firebase', 'Cloud Functions', 'Firestore', 'Node.js'],
   },
   {
     group: 'Cloud & DevOps',
-    items: [
-      { name: 'Git', level: 80 },
-      { name: 'GitHub Actions', level: 60 },
-      { name: 'Google Cloud', level: 55 },
-    ],
+    items: ['Git', 'GitHub Actions', 'Google Cloud'],
   },
 ]
