@@ -16,7 +16,7 @@ export const profile = {
   // Leave any of these as '' to hide the icon.
   linkedin: 'https://www.linkedin.com/in/your-profile',
   github: 'https://github.com/marcdavison',
-  email: '',
+  email: 'marcdavison77@hotmail.com',
 }
 
 // Each block is a sub-heading followed by a paragraph.
@@ -33,7 +33,7 @@ export const about = [
 
 export const experience = [
   {
-    start: 'Jan 2022',
+    start: ' 2022',
     end: 'Present',
     role: 'Software engineer',
     company: 'Company Name',
@@ -47,13 +47,15 @@ export const experience = [
     tech: ['React', 'TypeScript', 'Node.js', 'Firebase'],
   },
   {
-    start: 'Jun 2019',
+    start: 'June 2023',
     end: 'Dec 2021',
-    role: 'Junior developer',
-    company: 'Previous Company',
-    url: '',
-    points: ['What you worked on and what you learned.'],
-    tech: ['JavaScript', 'HTML', 'CSS'],
+    role: 'Senior developer',
+    company: 'SaleCycle',
+    url: 'https://www.salecycle.com/',
+    points: [`Worked within onboarding and support teams helping major e-commerce clients maximise conversion through behavioural analytics, customer journey tracking and onsite personalisation. Using TypeScript, SQL and web analytics tools, I analysed customer interactions, 
+    identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes. Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. 
+    Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation.`],
+    tech: ['JavaScript', 'TypeScript', 'SQL', 'AWS Cloudwatch', 'Handlebars', 'Cucumber', 'Angular', 'NodeJS'],
   },
 ]
 
