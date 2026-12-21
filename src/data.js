@@ -122,7 +122,7 @@ export const technology = [
   },
   {
     group: "Databases & Backend Services",
-    items: ['SQL', 'Firebase', 'Firestore"],
+    items: ['SQL', 'Firebase', 'Firestore', 'MongoDB'],
   },
   {
     group: 'Cloud, DevOps & Architecture',
@@ -130,7 +130,7 @@ export const technology = [
   },
   {
     group: 'Testing and Automation',
-    items: ['Playwright', 'Cypress', 'Cucmber'],
+    items: ['Playwright', 'Cypress', 'Cucumber'],
   },
   {
     group: 'Observability & Analytics',
