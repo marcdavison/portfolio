@@ -81,15 +81,57 @@ export const projects = [
 
 export const courses = [
   {
-    title: 'Course or certification name',
-    provider: 'Provider',
-    date: 'Month 2026',
+    title: 'Claude Platform',
+    provider: 'Anthropic',
+    date: 'WIP December 2026',
     url: '',
   },
   {
-    title: 'Another course',
-    provider: 'Provider',
-    date: 'Month 2025',
+    title: 'Claude Code 101',
+    provider: 'Anthropic',
+    date: 'November 2026',
+    url: '',
+  },
+  {
+    title: 'Claude 101',
+    provider: 'Anthropic',
+    date: 'November 2026',
+    url: '',
+  },
+  {
+    title: 'React Native - The Practice Guide',
+    provider: 'Maximilian Schwarzmuller - Udemy',
+    date: 'October 2025',
+    url: '',
+  },
+  {
+    title: 'React  - The Complete Guide (inc. NextJS, Redux)',
+    provider: 'Maximilian Schwarzmuller - Udemy',
+    date: 'September 2024',
+    url: '',
+  },
+  {
+    title: 'AWS Technical Essentials',
+    provider: ' AWS Partner Network',
+    date: '2023',
+    url: '',
+  },
+  {
+    title: 'AWS Partner Accreditation (Technical)',
+    provider: 'AWS Partner Network',
+    date: '2023',
+    url: '',
+  },
+  {
+    title: 'NodeJS The Complete Guide (MVC, REST APIs, GraphQL, Deno)',
+    provider: 'Maximilian Schwarzmuller - Udemy',
+    date: '2017',
+    url: '',
+  },
+  {
+    title: 'The Complete Angular Course: Beginner to Advanced',
+    provider: 'Maximilian Schwarzmuller - Udemy',
+    date: '2017',
     url: '',
   },
 ]
