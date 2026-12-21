@@ -97,15 +97,51 @@ export const courses = [
 // Skills, grouped. Shown as a simple list under each heading.
 export const technology = [
   {
-    group: 'Frontend',
-    items: ['React', 'React Native', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
+    group: 'Languages',
+    items: [ 'JavaScript', 'TypeScript', 'PHP', 'SQL'],
   },
   {
-    group: 'Backend',
-    items: ['Firebase', 'Cloud Functions', 'Firestore', 'Node.js'],
+    group: 'Languages',
+    items: [ 'JavaScript', 'TypeScript', 'PHP', 'SQL'],
   },
   {
-    group: 'Cloud & DevOps',
-    items: ['Git', 'GitHub Actions', 'Google Cloud'],
+    group: 'Dev Tools & Software',
+    items: [ 'VS Code', 'Github', 'Gitlab', 'Postman', 'Teamsite', 'Adobe Experience Manager', 'Salesforce', 'SQL Server Management Studio', 'Joomla', 'Wordpress'],
+  },
+  {
+    group: 'AI Assisted Development',
+    items: [ 'Claude'],
+  },
+  {
+    group: 'Frontend & Mobile',
+    items: [ 'Angular', 'React', 'React Native (Expo)', 'NextJs'],
+  },
+  {
+    group: "Backend & Api's",
+    items: ['NodeJS', 'Express', 'ASP', 'JSP', 'GraphQL'],
+  },
+  {
+    group: "Databases & Backend Services",
+    items: ['SQL', 'Firebase', 'Firestore"],
+  },
+  {
+    group: 'Cloud, DevOps & Architecture',
+    items: ['GCP', 'AWS', 'Ci/CD', 'Serverless'],
+  },
+  {
+    group: 'Testing and Automation',
+    items: ['Playwright', 'Cypress', 'Cucmber'],
+  },
+  {
+    group: 'Observability & Analytics',
+    items: ['Splunk', 'DataDog', 'PostHog', 'Google Analyitcs', 'Adobe Analytics'],
+  },
+  {
+    group: 'Build tools and package management',
+    items: ['npm', 'Webpack'],
+  },
+  {
+    group: 'Templating engines',
+    items: ['EJS', 'Handlebars', 'PUG'],
   },
 ]
