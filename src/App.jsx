@@ -44,6 +44,19 @@ function Section({ id, title, children }) {
   )
 }
 
+// Splits text on blank lines ("\n\n") into separate paragraphs.
+function Paragraphs({ text, firstClass = '' }) {
+  return String(text ?? '')
+    .split(/\n\s*\n/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t, i) => (
+      <p key={i} className={i === 0 ? firstClass : ''}>
+        {t}
+      </p>
+    ))
+}
+
 function TechLine({ items }) {
   if (!items?.length) return null
   return <p className="tech-line">{items.join(' · ')}</p>
@@ -95,7 +108,7 @@ export default function App() {
             {about.map((a, i) => (
               <div className="prose" key={a.heading}>
                 <h3>{a.heading}</h3>
-                <p className={i === 0 ? 'dropcap' : ''}>{a.text}</p>
+                <Paragraphs text={a.text} firstClass={i === 0 ? 'dropcap' : ''} />
               </div>
             ))}
           </Section>
@@ -113,8 +126,8 @@ export default function App() {
                     <h3>
                       {e.role}, <ExternalLink href={e.url} className="company">{e.company}</ExternalLink>
                     </h3>
-                    {e.points.map((p, i) => (
-                      <p key={i}>{p}</p>
+                    {(Array.isArray(e.points) ? e.points : [e.points]).map((p, i) => (
+                      <Paragraphs key={i} text={p} />
                     ))}
                     <TechLine items={e.tech} />
                   </div>
@@ -142,7 +155,7 @@ export default function App() {
                   <h3>
                     <ExternalLink href={p.url}>{p.title}</ExternalLink>
                   </h3>
-                  <p>{p.description}</p>
+                  <Paragraphs text={p.description} />
                   <TechLine items={p.tech} />
                 </article>
               ))}
