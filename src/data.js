@@ -22,8 +22,8 @@ export const profile = {
 // Each block is a sub-heading followed by a paragraph.
 export const about = [
   {
-    heading: 'What I do',
-    text: 'I build full-stack apps with React, React Native and Firebase, from the first idea through to the app store. I care about clean code, fast feedback and products that feel good to use.',
+    heading: 'IN THE BEGINNING',
+    text: 'I landed in the world of programming and software by chance. Whilst enjoying a degree in Media Tech & Production it became clear that the industries of TV, Radio and Print were not the easiest to break into. So I pivoted, I turned my 3 year university stint into a 4 year sandwich degree and landed my first role building eLearning software using an icon-based programming tool called Macromedia Authorware. During this placement the penny dropped and I excelled.\n\nThe process of receiving a problem and architecting my way to answer was something that I took to like a duck to water and I genuinely love this challenge in our work. After these early steps I continued to grow, working closely with clients such as RBS, BMW and Lloyds Pharmacy. As the technology advanced so did my skillset and it’s this “keeping up with the tech” belief or mantra that has held me in good stead in this industry.',
   },
   {
     heading: 'Outside of work',
