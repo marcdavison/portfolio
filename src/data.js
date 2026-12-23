@@ -33,18 +33,16 @@ export const about = [
 
 export const experience = [
   {
-    start: ' 2022',
-    end: 'Present',
-    role: 'Software engineer',
-    company: 'Company Name',
+    start: 'Dec 2021',
+    end: 'Dec 2026',
+    role: 'Senior Software engineer',
+    company: 'Leighton / British Airways',
     url: '', // company website (optional)
     // One paragraph per entry.
     points: [
-      'A one-line summary of the role and the team you work in.',
-      'A highlight: something you built or led, and the impact it had.',
-      'Another highlight: a technical challenge you solved.',
+      'Technical lead for the British Airways Help platform, helping evolve the product from MVP into a mature enterprise Angular application serving a global customer base. Working as part of an Agile team I am the key technical driver across the full development lifecycle. From ideation, through development and then to support I play a key role in developing a product to help our customers self-serve before, during and after their journey with BA.',
     ],
-    tech: ['React', 'TypeScript', 'Node.js', 'Firebase'],
+    tech: ['Angular', 'TypeScript', 'AEM', 'Adobe Target', 'GraphQL', 'Salesforce / Agentforce', 'Node.js'],
   },
   {
     start: 'June 2023',
@@ -53,8 +51,10 @@ export const experience = [
     company: 'SaleCycle',
     url: 'https://www.salecycle.com/',
     points: [`Worked within onboarding and support teams helping major e-commerce clients maximise conversion through behavioural analytics, customer journey tracking and onsite personalisation. Using TypeScript, SQL and web analytics tools, I analysed customer interactions, 
-    identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes.\n\n Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. 
-    Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation.`],
+    identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes.`,
+    'Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. 
+    Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation.'        
+    ],
     tech: ['JavaScript', 'TypeScript', 'SQL', 'AWS Cloudwatch', 'Handlebars', 'Cucumber', 'Angular', 'NodeJS'],
   },
 ]
@@ -64,12 +64,12 @@ export const cv = ''
 
 export const projects = [
   {
-    title: 'Football Predictor: React Native + Firebase',
-    url: '', // live link, app store link or repo (optional)
+    title: 'PredictTheScore: React Native + Firebase',
+    url: 'https://www.predictthescore.co.uk', // live link, app store link or repo (optional)
     image: '', // e.g. 'projects/predictor.png' (optional)
     description:
       'A mobile prediction game for friends: predict the score of every fixture, climb a live leaderboard, and get push notification reminders before kick-off. Scheduled Cloud Functions check who is missing predictions and send personalised Expo push notifications.',
-    tech: ['React Native', 'Expo', 'Firebase', 'Cloud Functions', 'Firestore'],
+    tech: ['React Native', 'Expo', 'Firebase', 'Cloud Functions', 'Firestore', 'Agent LLM', 'Posthog'],
   },
   {
     title: 'Developer Portfolio',
@@ -140,10 +140,6 @@ export const courses = [
 
 // Skills, grouped. Shown as a simple list under each heading.
 export const technology = [
-  {
-    group: 'Languages',
-    items: [ 'JavaScript', 'TypeScript', 'PHP', 'SQL'],
-  },
   {
     group: 'Languages',
     items: [ 'JavaScript', 'TypeScript', 'PHP', 'SQL'],
