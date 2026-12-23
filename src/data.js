@@ -50,10 +50,8 @@ export const experience = [
     role: 'Senior developer',
     company: 'SaleCycle',
     url: 'https://www.salecycle.com/',
-    points: ["Worked within onboarding and support teams helping major e-commerce clients maximise conversion through behavioural analytics, customer journey tracking and onsite personalisation. Using TypeScript, SQL and web analytics tools, I analysed customer interactions, 
-    identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes.",
-    "Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. 
-    Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation."
+    points: ['Worked within onboarding and support teams helping major e-commerce clients maximise conversion through behavioural analytics, customer journey tracking and onsite personalisation. Using TypeScript, SQL and web analytics tools, I analysed customer interactions, identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes.',
+    'Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation.'
     ],
     tech: ['JavaScript', 'TypeScript', 'SQL', 'AWS Cloudwatch', 'Handlebars', 'Cucumber', 'Angular', 'NodeJS'],
   },
