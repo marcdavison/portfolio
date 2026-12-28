@@ -45,7 +45,7 @@ export const experience = [
     tech: ['Angular', 'TypeScript', 'AEM', 'Adobe Target', 'GraphQL', 'Salesforce / Agentforce', 'Node.js'],
   },
   {
-    start: 'June 2023',
+    start: 'June 2013',
     end: 'Dec 2021',
     role: 'Senior developer',
     company: 'SaleCycle',
@@ -172,7 +172,7 @@ export const technology = [
   },
   {
     group: 'Observability & Analytics',
-    items: ['Splunk', 'DataDog', 'PostHog', 'Google Analyitcs', 'Adobe Analytics'],
+    items: ['Splunk', 'DataDog', 'PostHog', 'Google Analytics', 'Adobe Analytics'],
   },
   {
     group: 'Build tools and package management',
