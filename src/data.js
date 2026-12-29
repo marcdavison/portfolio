@@ -42,6 +42,13 @@ export const experience = [
     points: [
       'Technical lead for the British Airways Help platform, helping evolve the product from MVP into a mature enterprise Angular application serving a global customer base. Working as part of an Agile team I am the key technical driver across the full development lifecycle. From ideation, through development and then to support I play a key role in developing a product to help our customers self-serve before, during and after their journey with BA.',
     ],
+    // Optional: highlights that expand when clicked. Remove, or leave as [], to hide.
+    // Use \n\n in a description to start a new paragraph.
+    highlights: [
+      { title: 'Mock highlight one', description: 'Mock description. Replace this with real content.' },
+      { title: 'Mock highlight two', description: 'Mock description. Replace this with real content.\n\nThis is a second paragraph, made with a blank line.' },
+      { title: 'Mock highlight three', description: 'Mock description. Replace this with real content.' },
+    ],
     tech: ['Angular', 'TypeScript', 'AEM', 'Adobe Target', 'GraphQL', 'Salesforce / Agentforce', 'Node.js'],
   },
   {
@@ -52,6 +59,11 @@ export const experience = [
     url: 'https://www.salecycle.com/',
     points: ['Worked within onboarding and support teams helping major e-commerce clients maximise conversion through behavioural analytics, customer journey tracking and onsite personalisation. Using TypeScript, SQL and web analytics tools, I analysed customer interactions, identified behavioural patterns and implemented technical enhancements to improve data quality and business outcomes.',
     'Collaborated closely with designers, consultants and clients to create personalised customer experiences, troubleshoot production issues and continuously refine platform performance. Played an active role in mentoring new team members and sharing technical knowledge across the wider organisation.'
+    ],
+    highlights: [
+      { title: 'Mock highlight one', description: 'Mock description. Replace this with real content.' },
+      { title: 'Mock highlight two', description: 'Mock description. Replace this with real content.\n\nThis is a second paragraph, made with a blank line.' },
+      { title: 'Mock highlight three', description: 'Mock description. Replace this with real content.' },
     ],
     tech: ['JavaScript', 'TypeScript', 'SQL', 'AWS Cloudwatch', 'Handlebars', 'Cucumber', 'Angular', 'NodeJS'],
   },

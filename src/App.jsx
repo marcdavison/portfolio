@@ -62,6 +62,24 @@ function TechLine({ items }) {
   return <p className="tech-line">{items.join(' · ')}</p>
 }
 
+// Native <details> gives keyboard and screen reader support without any JavaScript.
+function Highlights({ items }) {
+  if (!items?.length) return null
+  return (
+    <div className="highlights">
+      <h4>Highlights</h4>
+      {items.map((h, i) => (
+        <details key={i}>
+          <summary>{h.title}</summary>
+          <div className="highlight-body">
+            <Paragraphs text={h.description} />
+          </div>
+        </details>
+      ))}
+    </div>
+  )
+}
+
 export default function App() {
   const links = [
     { label: 'LinkedIn', href: profile.linkedin },
@@ -129,6 +147,7 @@ export default function App() {
                     {(Array.isArray(e.points) ? e.points : [e.points]).map((p, i) => (
                       <Paragraphs key={i} text={p} />
                     ))}
+                    <Highlights items={e.highlights} />
                     <TechLine items={e.tech} />
                   </div>
                 </li>
