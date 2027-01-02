@@ -45,14 +45,16 @@ function Section({ id, title, children }) {
 }
 
 // Splits text on blank lines ("\n\n") into separate paragraphs.
-function Paragraphs({ text, firstClass = '' }) {
+// `after` (optional) is added inline at the end of the last paragraph.
+function Paragraphs({ text, firstClass = '', after = null }) {
   return String(text ?? '')
     .split(/\n\s*\n/)
     .map((t) => t.trim())
     .filter(Boolean)
-    .map((t, i) => (
+    .map((t, i, all) => (
       <p key={i} className={i === 0 ? firstClass : ''}>
         {t}
+        {after && i === all.length - 1 && <> {after}</>}
       </p>
     ))
 }
@@ -126,7 +128,17 @@ export default function App() {
             {about.map((a, i) => (
               <div className="prose" key={a.heading}>
                 <h3>{a.heading}</h3>
-                <Paragraphs text={a.text} firstClass={i === 0 ? 'dropcap' : ''} />
+                <Paragraphs
+                  text={a.text}
+                  firstClass={i === 0 ? 'dropcap' : ''}
+                  after={
+                    a.link && a.linkText && (
+                      <a className="ext" href={a.link}>
+                        {a.linkText}
+                      </a>
+                    )
+                  }
+                />
               </div>
             ))}
           </Section>
@@ -142,7 +154,12 @@ export default function App() {
                   </p>
                   <div>
                     <h3>
-                      {e.role}, <ExternalLink href={e.url} className="company">{e.company}</ExternalLink>
+                      {e.role}
+                      {e.company && (
+                        <>
+                          , <ExternalLink href={e.url} className="company">{e.company}</ExternalLink>
+                        </>
+                      )}
                     </h3>
                     {(Array.isArray(e.points) ? e.points : [e.points]).map((p, i) => (
                       <Paragraphs key={i} text={p} />
